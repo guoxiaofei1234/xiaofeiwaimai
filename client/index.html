@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>小肥美食 xiaofeiwaimai · 记录每一道值得分享的家常味道</title>
+    <meta
+      name="description"
+      content="小肥美食（xiaofeiwaimai）是一个美食分享社区：发现家常菜、川菜、烘焙、甜品、汤羹与海鲜菜谱，跟着步骤做出属于自己的味道。"
+    />
+    <meta name="theme-color" content="#ff6b35" />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/app.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <span class="ambient-orb orb-1"></span>
+      <span class="ambient-orb orb-2"></span>
+      <span class="ambient-orb orb-3"></span>
+    </div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#/home">
+          <span class="brand-mark">🍲</span>
+          <span class="brand-text">
+            <strong>小肥美食</strong>
+            <small>xiaofeiwaimai</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="主导航">
+          <a href="#/home" data-nav="/home">首页</a>
+          <a href="#/takeout" data-nav="/takeout">点外卖</a>
+          <a href="#/recipes" data-nav="/recipes">菜谱</a>
+          <a href="#/rank" data-nav="/rank">排行榜</a>
+          <a href="#/publish" data-nav="/publish">发布</a>
+        </nav>
+
+        <form class="header-search" data-action="search" role="search">
+          <input type="search" name="q" placeholder="搜菜名、食材或作者" autocomplete="off" aria-label="搜索菜谱" />
+          <button type="submit" aria-label="搜索">搜索</button>
+        </form>
+
+        <div class="header-actions" id="header-actions"></div>
+      </div>
+    </header>
+
+    <main id="app" class="app-main"></main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="brand-mark small">🍲</span>
+          <div>
+            <strong>小肥美食 xiaofeiwaimai</strong>
+            <p>把每一顿饭，做成值得分享的小确幸。</p>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="#/recipes">发现菜谱</a>
+          <a href="#/rank">排行榜</a>
+          <a href="#/publish">发布菜谱</a>
+        </div>
+        <p class="footer-note">前后端分离实践项目 · 菜谱内容均为示例数据</p>
+      </div>
+    </footer>
+
+    <nav class="mobile-nav" aria-label="移动端导航">
+      <a href="#/home" data-nav="/home"><span>🏠</span>首页</a>
+      <a href="#/takeout" data-nav="/takeout"><span>🛵</span>外卖</a>
+      <a href="#/recipes" data-nav="/recipes"><span>🔍</span>菜谱</a>
+      <a href="#/rank" data-nav="/rank"><span>🏆</span>排行</a>
+      <a href="#/me" data-nav="/me"><span>👤</span>我的</a>
+    </nav>
+
+    <div id="modal-root"></div>
+    <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+    <script src="assets/js/api.js"></script>
+    <script src="assets/js/takeout.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>

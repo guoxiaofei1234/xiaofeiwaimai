@@ -1,0 +1,13 @@
+{
+  "name": "xiaofeiwaimai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "小肥美食 xiaofeiwaimai —— 前后端分离的美食分享社区",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
